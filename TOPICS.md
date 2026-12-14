@@ -10,7 +10,7 @@ SMM = for aspiring/working social media managers (cta: school). BIZ = for busine
 - [x] SMM — How to build a social media manager portfolio with no experience → /blog/social-media-manager-portfolio/
 - [x] BIZ — Should you hire a social media manager or an agency? (pros, cons, costs) → /blog/social-media-manager-or-agency/
 - [x] SMM — Social media content calendar: how to plan a month of posts (free template outline) → /blog/social-media-content-calendar/
-- [ ] BIZ — How to run Instagram and Facebook ads in Nigeria (beginner's guide, budget in ₦)
+- [x] BIZ — How to run Instagram and Facebook ads in Nigeria (beginner's guide, budget in ₦) → /blog/facebook-instagram-ads-nigeria/
 - [ ] SMM — How to get social media management clients (pitching scripts that work)
 - [ ] BIZ — TikTok marketing for Nigerian businesses
 - [ ] SMM — Social media manager skills employers look for (and how to prove them)
