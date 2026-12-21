@@ -188,7 +188,7 @@ def render_md(md_text):
     toc = md.toc_tokens
     # external links open safely in a new tab
     out = re.sub(r'<a href="(https?://(?!www\.sublimemedialimited\.com)[^"]+)"',
-                 r'<a href="\1" target="_blank" rel="noopener">', out)
+                 r'<a href="\1" target="_blank" rel="noopener"', out)
     # lazy-load + decode images inside the article
     out = out.replace("<img ", '<img loading="lazy" decoding="async" ')
     # wrap tables for small screens
