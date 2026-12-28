@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf2f2"/><stop offset="1" stop-color="#f5f5f6"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1100" cy="100" r="180" fill="#d80707" opacity=".07"/>
+  <polygon points="0,675 0,420 260,675" fill="#0b0b0c" opacity=".06"/>
+<rect x="80" y="520" width="1040" height="24" rx="10" fill="#0b0b0c"/><rect x="130" y="544" width="20" height="131" fill="#0b0b0c"/><rect x="1050" y="544" width="20" height="131" fill="#0b0b0c"/>
+  <g transform="translate(330 300)">
+    <path d="M-95 230 C-95 120 -60 80 0 80 C60 80 95 120 95 230 Z" fill="#0b0b0c"/>
+    <rect x="-16" y="40" width="32" height="46" rx="10" fill="#7a4a2e"/>
+    <circle cx="0" cy="0" r="54" fill="#8a5636"/>
+    <path d="M-54 -8 C-56 -50 -30 -62 0 -62 C30 -62 56 -50 54 -8 C46 -30 24 -34 0 -34 C-24 -34 -46 -30 -54 -8 Z" fill="#1c120d"/>
+    <circle cx="-18" cy="2" r="5" fill="#1c120d"/><circle cx="18" cy="2" r="5" fill="#1c120d"/>
+    <path d="M-15 26 Q0 36 15 26" fill="none" stroke="#1c120d" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-30 40 Q0 58 30 40" fill="none" stroke="#1c120d" stroke-width="6" opacity=".5"/>
+  </g>
+<path d="M260 440 C300 480 380 490 460 470" fill="none" stroke="#0b0b0c" stroke-width="30" stroke-linecap="round"/><circle cx="470" cy="468" r="16" fill="#8a5636"/>
+<rect x="500" y="290" width="340" height="220" rx="14" fill="#0b0b0c"/><rect x="516" y="306" width="308" height="188" rx="6" fill="#fff"/><rect x="470" y="506" width="400" height="16" rx="8" fill="#5d5f64"/>
+<rect x="550" y="420" width="40" height="50" fill="#c9cacd"/><rect x="610" y="390" width="40" height="80" fill="#c9cacd"/><rect x="670" y="340" width="40" height="130" fill="#d80707"/><rect x="730" y="400" width="40" height="70" fill="#c9cacd"/>
+<g font-family="Gilroy, Arial, sans-serif" font-weight="700"><text x="690" y="330" text-anchor="middle" font-size="18" fill="#d80707">Best video</text></g>
+<rect x="900" y="440" width="150" height="90" rx="12" fill="#2f8f5b" transform="rotate(-8 975 485)"/><rect x="915" y="465" width="40" height="28" rx="4" fill="#ffd27a" transform="rotate(-8 975 485)"/>
+<g font-family="Gilroy, Arial, sans-serif" font-weight="700"><text x="1000" y="470" font-size="34" fill="#fff" transform="rotate(-8 975 485)">$</text></g>
+<rect x="930" y="250" width="120" height="170" rx="14" fill="#5d5f64"/><rect x="946" y="266" width="88" height="40" rx="6" fill="#f5f5f6"/>
+<rect x="946" y="320" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="977" y="320" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="1008" y="320" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="946" y="350" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="977" y="350" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="1008" y="350" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="946" y="380" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="977" y="380" width="24" height="22" rx="5" fill="#c9cacd"/>
+<rect x="1008" y="380" width="24" height="22" rx="5" fill="#c9cacd"/>
+<g font-family="Gilroy, Arial, sans-serif" font-weight="700"><circle cx="200" cy="150" r="46" fill="#ffd27a"/><text x="200" y="167" text-anchor="middle" font-size="48" fill="#0b0b0c">?</text></g>
+</svg>
